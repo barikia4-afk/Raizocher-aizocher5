@@ -1,0 +1,7 @@
+{
+  "name": "Raizocher Launcher",
+  "description": "Android Home Launcher web experience with customizable pages, themes, motion, glass styles, edge widget, and smart search.",
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
